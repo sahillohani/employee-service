@@ -16,16 +16,21 @@ public class Employee {
 	    private String firstName;
 	    private String lastName;
 	    private String email;
-		public Employee(int id, String firstName, String lastName, String email) {
+	    private String departmentCode;
+	
+	    
+	    
+		public Employee() {
+			super();
+			// TODO Auto-generated constructor stub
+		}
+		public Employee(int id, String firstName, String lastName, String email, String departmentCode) {
 			super();
 			this.id = id;
 			this.firstName = firstName;
 			this.lastName = lastName;
 			this.email = email;
-		}
-		public Employee() {
-			super();
-			// TODO Auto-generated constructor stub
+			this.departmentCode = departmentCode;
 		}
 		public int getId() {
 			return id;
@@ -51,6 +56,13 @@ public class Employee {
 		public void setEmail(String email) {
 			this.email = email;
 		}
-
+		public String getDepartmentCode() {
+			return departmentCode;
+		}
+		public void setDepartmentCode(String departmentCode) {
+			this.departmentCode = departmentCode;
+		}
+		
+		
 
 }

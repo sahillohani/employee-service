@@ -9,6 +9,8 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+
+import com.sahil.employee_service.dto.ApiResponseDto;
 import com.sahil.employee_service.dto.EmployeeDto;
 import com.sahil.employee_service.service.EmployeeService;
 
@@ -28,9 +30,9 @@ public class EmployeeController {
 	}
 	
 	@GetMapping("{id}")
-	public ResponseEntity<EmployeeDto> getEmployeeById(@PathVariable("id") int EmpId){
-		EmployeeDto employeeById = employeeService.getEmployeeById(EmpId);
-		return new ResponseEntity<EmployeeDto>(employeeById, HttpStatus.FOUND);
+	public ResponseEntity<ApiResponseDto> getEmployeeById(@PathVariable("id") int EmpId){
+		ApiResponseDto apiResponseDto = employeeService.getEmployeeById(EmpId);
+		return new ResponseEntity<ApiResponseDto>(apiResponseDto, HttpStatus.FOUND);
 	}
 	
 	@PostMapping()
